@@ -1,0 +1,301 @@
+timestamp,developer,application,event_type,duration_minutes
+2026-12-10 09:00:00,Developer A,Slack,interruption,2
+2026-12-10 09:02:00,Developer A,Browser,research,5
+2026-12-10 09:07:00,Developer A,VS Code,coding,13
+2026-12-10 09:20:00,Developer A,VS Code,coding,13
+2026-12-10 09:33:00,Developer A,Jira,task_review,3
+2026-12-10 09:36:00,Developer A,Slack,interruption,2
+2026-12-10 09:38:00,Developer A,VS Code,coding,5
+2026-12-10 09:43:00,Developer A,VS Code,coding,11
+2026-12-10 09:54:00,Developer A,VS Code,coding,5
+2026-12-10 09:59:00,Developer A,Slack,interruption,13
+2026-12-10 10:12:00,Developer A,VS Code,coding,5
+2026-12-10 10:17:00,Developer A,VS Code,coding,6
+2026-12-10 10:23:00,Developer A,Browser,research,2
+2026-12-10 10:25:00,Developer A,Browser,research,4
+2026-12-10 10:29:00,Developer A,Slack,interruption,7
+2026-12-10 10:36:00,Developer A,VS Code,coding,5
+2026-12-10 10:41:00,Developer A,Terminal,development,7
+2026-12-10 10:48:00,Developer A,VS Code,coding,8
+2026-12-10 10:56:00,Developer A,VS Code,coding,15
+2026-12-10 11:11:00,Developer A,VS Code,coding,6
+2026-12-10 11:17:00,Developer A,Browser,research,13
+2026-12-10 11:30:00,Developer A,VS Code,coding,3
+2026-12-10 11:33:00,Developer A,Terminal,development,8
+2026-12-10 11:41:00,Developer A,VS Code,coding,6
+2026-12-10 11:47:00,Developer A,Browser,research,11
+2026-12-10 11:58:00,Developer A,Jira,task_review,7
+2026-12-10 12:05:00,Developer A,Slack,interruption,13
+2026-12-10 12:18:00,Developer A,VS Code,coding,12
+2026-12-10 12:30:00,Developer A,VS Code,coding,6
+2026-12-10 12:36:00,Developer A,Terminal,development,15
+2026-12-10 12:51:00,Developer A,VS Code,coding,3
+2026-12-10 12:54:00,Developer A,VS Code,coding,9
+2026-12-10 13:03:00,Developer A,Slack,interruption,7
+2026-12-10 13:10:00,Developer A,VS Code,coding,7
+2026-12-10 13:17:00,Developer A,VS Code,coding,6
+2026-12-10 13:23:00,Developer A,Slack,interruption,12
+2026-12-10 13:35:00,Developer A,Slack,interruption,11
+2026-12-10 13:46:00,Developer A,Slack,interruption,10
+2026-12-10 13:56:00,Developer A,Slack,interruption,4
+2026-12-10 14:00:00,Developer A,VS Code,coding,6
+2026-12-10 14:06:00,Developer A,Terminal,development,12
+2026-12-10 14:18:00,Developer A,Slack,interruption,5
+2026-12-10 14:23:00,Developer A,Slack,interruption,15
+2026-12-10 14:38:00,Developer A,Browser,research,2
+2026-12-10 14:40:00,Developer A,VS Code,coding,2
+2026-12-10 14:42:00,Developer A,Browser,research,8
+2026-12-10 14:50:00,Developer A,VS Code,coding,5
+2026-12-10 14:55:00,Developer A,Jira,task_review,11
+2026-12-10 15:06:00,Developer A,Jira,task_review,7
+2026-12-10 15:13:00,Developer A,VS Code,coding,9
+2026-12-10 15:22:00,Developer A,VS Code,coding,12
+2026-12-10 15:34:00,Developer A,VS Code,coding,6
+2026-12-10 15:40:00,Developer A,VS Code,coding,13
+2026-12-10 15:53:00,Developer A,Slack,interruption,6
+2026-12-10 15:59:00,Developer A,Browser,research,8
+2026-12-10 16:07:00,Developer A,Jira,task_review,8
+2026-12-10 16:15:00,Developer A,VS Code,coding,4
+2026-12-10 16:19:00,Developer A,VS Code,coding,3
+2026-12-10 16:22:00,Developer A,Browser,research,15
+2026-12-10 16:37:00,Developer A,VS Code,coding,12
+2026-12-10 16:49:00,Developer A,VS Code,coding,12
+2026-12-10 17:01:00,Developer A,VS Code,coding,3
+2026-12-10 17:04:00,Developer A,VS Code,coding,11
+2026-12-10 17:15:00,Developer A,Terminal,development,10
+2026-12-10 17:25:00,Developer A,VS Code,coding,10
+2026-12-10 17:35:00,Developer A,Jira,task_review,2
+2026-12-10 17:37:00,Developer A,Slack,interruption,3
+2026-12-10 17:40:00,Developer A,Slack,interruption,10
+2026-12-10 17:50:00,Developer A,Browser,research,14
+2026-12-10 18:04:00,Developer A,Slack,interruption,3
+2026-12-10 18:07:00,Developer A,VS Code,coding,4
+2026-12-10 18:11:00,Developer A,VS Code,coding,13
+2026-12-10 18:24:00,Developer A,Jira,task_review,6
+2026-12-10 18:30:00,Developer A,Terminal,development,14
+2026-12-10 18:44:00,Developer A,VS Code,coding,3
+2026-12-10 18:47:00,Developer A,Jira,task_review,6
+2026-12-10 18:53:00,Developer A,Browser,research,10
+2026-12-10 19:03:00,Developer A,Slack,interruption,4
+2026-12-10 19:07:00,Developer A,VS Code,coding,4
+2026-12-10 19:11:00,Developer A,VS Code,coding,14
+2026-12-10 19:25:00,Developer A,Jira,task_review,2
+2026-12-10 19:27:00,Developer A,Slack,interruption,9
+2026-12-10 19:36:00,Developer A,VS Code,coding,7
+2026-12-10 19:43:00,Developer A,Jira,task_review,15
+2026-12-10 19:58:00,Developer A,Browser,research,5
+2026-12-10 20:03:00,Developer A,VS Code,coding,11
+2026-12-10 20:14:00,Developer A,Terminal,development,3
+2026-12-10 20:17:00,Developer A,Browser,research,15
+2026-12-10 20:32:00,Developer A,VS Code,coding,14
+2026-12-10 20:46:00,Developer A,VS Code,coding,4
+2026-12-10 20:50:00,Developer A,VS Code,coding,9
+2026-12-10 20:59:00,Developer A,Terminal,development,4
+2026-12-10 21:03:00,Developer A,VS Code,coding,15
+2026-12-10 21:18:00,Developer A,Slack,interruption,5
+2026-12-10 21:23:00,Developer A,Jira,task_review,14
+2026-12-10 21:37:00,Developer A,Slack,interruption,5
+2026-12-10 21:42:00,Developer A,Slack,interruption,8
+2026-12-10 21:50:00,Developer A,Terminal,development,12
+2026-12-10 22:02:00,Developer A,VS Code,coding,10
+2026-12-10 22:12:00,Developer A,VS Code,coding,5
+2026-12-10 09:00:00,Developer B,VS Code,coding,7
+2026-12-10 09:07:00,Developer B,VS Code,coding,10
+2026-12-10 09:17:00,Developer B,VS Code,coding,5
+2026-12-10 09:22:00,Developer B,VS Code,coding,13
+2026-12-10 09:35:00,Developer B,Slack,interruption,5
+2026-12-10 09:40:00,Developer B,VS Code,coding,2
+2026-12-10 09:42:00,Developer B,Jira,task_review,3
+2026-12-10 09:45:00,Developer B,VS Code,coding,6
+2026-12-10 09:51:00,Developer B,Slack,interruption,5
+2026-12-10 09:56:00,Developer B,VS Code,coding,13
+2026-12-10 10:09:00,Developer B,Terminal,development,11
+2026-12-10 10:20:00,Developer B,Slack,interruption,5
+2026-12-10 10:25:00,Developer B,Browser,research,14
+2026-12-10 10:39:00,Developer B,VS Code,coding,3
+2026-12-10 10:42:00,Developer B,VS Code,coding,8
+2026-12-10 10:50:00,Developer B,VS Code,coding,8
+2026-12-10 10:58:00,Developer B,VS Code,coding,13
+2026-12-10 11:11:00,Developer B,VS Code,coding,12
+2026-12-10 11:23:00,Developer B,Terminal,development,3
+2026-12-10 11:26:00,Developer B,VS Code,coding,13
+2026-12-10 11:39:00,Developer B,VS Code,coding,15
+2026-12-10 11:54:00,Developer B,VS Code,coding,5
+2026-12-10 11:59:00,Developer B,VS Code,coding,9
+2026-12-10 12:08:00,Developer B,VS Code,coding,4
+2026-12-10 12:12:00,Developer B,VS Code,coding,5
+2026-12-10 12:17:00,Developer B,Jira,task_review,3
+2026-12-10 12:20:00,Developer B,VS Code,coding,15
+2026-12-10 12:35:00,Developer B,Jira,task_review,3
+2026-12-10 12:38:00,Developer B,VS Code,coding,10
+2026-12-10 12:48:00,Developer B,Browser,research,3
+2026-12-10 12:51:00,Developer B,Jira,task_review,15
+2026-12-10 13:06:00,Developer B,VS Code,coding,8
+2026-12-10 13:14:00,Developer B,VS Code,coding,5
+2026-12-10 13:19:00,Developer B,Jira,task_review,2
+2026-12-10 13:21:00,Developer B,VS Code,coding,2
+2026-12-10 13:23:00,Developer B,Terminal,development,6
+2026-12-10 13:29:00,Developer B,Jira,task_review,14
+2026-12-10 13:43:00,Developer B,VS Code,coding,8
+2026-12-10 13:51:00,Developer B,Slack,interruption,13
+2026-12-10 14:04:00,Developer B,Terminal,development,10
+2026-12-10 14:14:00,Developer B,Slack,interruption,9
+2026-12-10 14:23:00,Developer B,VS Code,coding,6
+2026-12-10 14:29:00,Developer B,VS Code,coding,2
+2026-12-10 14:31:00,Developer B,Slack,interruption,10
+2026-12-10 14:41:00,Developer B,VS Code,coding,7
+2026-12-10 14:48:00,Developer B,VS Code,coding,11
+2026-12-10 14:59:00,Developer B,VS Code,coding,15
+2026-12-10 15:14:00,Developer B,VS Code,coding,2
+2026-12-10 15:16:00,Developer B,Terminal,development,3
+2026-12-10 15:19:00,Developer B,Jira,task_review,3
+2026-12-10 15:22:00,Developer B,Slack,interruption,12
+2026-12-10 15:34:00,Developer B,Jira,task_review,8
+2026-12-10 15:42:00,Developer B,VS Code,coding,11
+2026-12-10 15:53:00,Developer B,VS Code,coding,11
+2026-12-10 16:04:00,Developer B,VS Code,coding,3
+2026-12-10 16:07:00,Developer B,VS Code,coding,11
+2026-12-10 16:18:00,Developer B,Slack,interruption,7
+2026-12-10 16:25:00,Developer B,Terminal,development,5
+2026-12-10 16:30:00,Developer B,Slack,interruption,7
+2026-12-10 16:37:00,Developer B,VS Code,coding,8
+2026-12-10 16:45:00,Developer B,VS Code,coding,12
+2026-12-10 16:57:00,Developer B,VS Code,coding,7
+2026-12-10 17:04:00,Developer B,Jira,task_review,3
+2026-12-10 17:07:00,Developer B,VS Code,coding,11
+2026-12-10 17:18:00,Developer B,Terminal,development,3
+2026-12-10 17:21:00,Developer B,VS Code,coding,5
+2026-12-10 17:26:00,Developer B,VS Code,coding,4
+2026-12-10 17:30:00,Developer B,Terminal,development,3
+2026-12-10 17:33:00,Developer B,Jira,task_review,7
+2026-12-10 17:40:00,Developer B,VS Code,coding,9
+2026-12-10 17:49:00,Developer B,Browser,research,13
+2026-12-10 18:02:00,Developer B,VS Code,coding,14
+2026-12-10 18:16:00,Developer B,Slack,interruption,2
+2026-12-10 18:18:00,Developer B,Slack,interruption,10
+2026-12-10 18:28:00,Developer B,VS Code,coding,12
+2026-12-10 18:40:00,Developer B,VS Code,coding,4
+2026-12-10 18:44:00,Developer B,VS Code,coding,3
+2026-12-10 18:47:00,Developer B,Browser,research,4
+2026-12-10 18:51:00,Developer B,VS Code,coding,11
+2026-12-10 19:02:00,Developer B,VS Code,coding,7
+2026-12-10 19:09:00,Developer B,VS Code,coding,12
+2026-12-10 19:21:00,Developer B,Jira,task_review,10
+2026-12-10 19:31:00,Developer B,VS Code,coding,15
+2026-12-10 19:46:00,Developer B,VS Code,coding,12
+2026-12-10 19:58:00,Developer B,VS Code,coding,6
+2026-12-10 20:04:00,Developer B,VS Code,coding,7
+2026-12-10 20:11:00,Developer B,Browser,research,12
+2026-12-10 20:23:00,Developer B,Terminal,development,4
+2026-12-10 20:27:00,Developer B,Browser,research,10
+2026-12-10 20:37:00,Developer B,Slack,interruption,10
+2026-12-10 20:47:00,Developer B,VS Code,coding,3
+2026-12-10 20:50:00,Developer B,Terminal,development,13
+2026-12-10 21:03:00,Developer B,Jira,task_review,10
+2026-12-10 21:13:00,Developer B,VS Code,coding,7
+2026-12-10 21:20:00,Developer B,Slack,interruption,4
+2026-12-10 21:24:00,Developer B,VS Code,coding,2
+2026-12-10 21:26:00,Developer B,VS Code,coding,14
+2026-12-10 21:40:00,Developer B,Terminal,development,2
+2026-12-10 21:42:00,Developer B,Jira,task_review,5
+2026-12-10 21:47:00,Developer B,Slack,interruption,12
+2026-12-10 09:00:00,Developer C,VS Code,coding,14
+2026-12-10 09:14:00,Developer C,Slack,interruption,15
+2026-12-10 09:29:00,Developer C,VS Code,coding,11
+2026-12-10 09:40:00,Developer C,Browser,research,5
+2026-12-10 09:45:00,Developer C,Jira,task_review,14
+2026-12-10 09:59:00,Developer C,Browser,research,8
+2026-12-10 10:07:00,Developer C,VS Code,coding,13
+2026-12-10 10:20:00,Developer C,Jira,task_review,14
+2026-12-10 10:34:00,Developer C,Terminal,development,14
+2026-12-10 10:48:00,Developer C,Slack,interruption,13
+2026-12-10 11:01:00,Developer C,Browser,research,6
+2026-12-10 11:07:00,Developer C,VS Code,coding,13
+2026-12-10 11:20:00,Developer C,VS Code,coding,15
+2026-12-10 11:35:00,Developer C,VS Code,coding,9
+2026-12-10 11:44:00,Developer C,VS Code,coding,15
+2026-12-10 11:59:00,Developer C,Jira,task_review,7
+2026-12-10 12:06:00,Developer C,VS Code,coding,14
+2026-12-10 12:20:00,Developer C,Jira,task_review,5
+2026-12-10 12:25:00,Developer C,VS Code,coding,5
+2026-12-10 12:30:00,Developer C,VS Code,coding,6
+2026-12-10 12:36:00,Developer C,Jira,task_review,14
+2026-12-10 12:50:00,Developer C,VS Code,coding,12
+2026-12-10 13:02:00,Developer C,VS Code,coding,12
+2026-12-10 13:14:00,Developer C,Terminal,development,10
+2026-12-10 13:24:00,Developer C,VS Code,coding,2
+2026-12-10 13:26:00,Developer C,VS Code,coding,6
+2026-12-10 13:32:00,Developer C,VS Code,coding,6
+2026-12-10 13:38:00,Developer C,VS Code,coding,11
+2026-12-10 13:49:00,Developer C,VS Code,coding,13
+2026-12-10 14:02:00,Developer C,Browser,research,8
+2026-12-10 14:10:00,Developer C,Slack,interruption,10
+2026-12-10 14:20:00,Developer C,VS Code,coding,11
+2026-12-10 14:31:00,Developer C,VS Code,coding,2
+2026-12-10 14:33:00,Developer C,Slack,interruption,2
+2026-12-10 14:35:00,Developer C,VS Code,coding,14
+2026-12-10 14:49:00,Developer C,VS Code,coding,13
+2026-12-10 15:02:00,Developer C,Terminal,development,13
+2026-12-10 15:15:00,Developer C,Slack,interruption,7
+2026-12-10 15:22:00,Developer C,VS Code,coding,12
+2026-12-10 15:34:00,Developer C,Jira,task_review,11
+2026-12-10 15:45:00,Developer C,VS Code,coding,15
+2026-12-10 16:00:00,Developer C,VS Code,coding,6
+2026-12-10 16:06:00,Developer C,VS Code,coding,12
+2026-12-10 16:18:00,Developer C,VS Code,coding,8
+2026-12-10 16:26:00,Developer C,Slack,interruption,10
+2026-12-10 16:36:00,Developer C,VS Code,coding,8
+2026-12-10 16:44:00,Developer C,Slack,interruption,8
+2026-12-10 16:52:00,Developer C,Slack,interruption,4
+2026-12-10 16:56:00,Developer C,Slack,interruption,6
+2026-12-10 17:02:00,Developer C,VS Code,coding,15
+2026-12-10 17:17:00,Developer C,VS Code,coding,6
+2026-12-10 17:23:00,Developer C,VS Code,coding,14
+2026-12-10 17:37:00,Developer C,Slack,interruption,12
+2026-12-10 17:49:00,Developer C,VS Code,coding,9
+2026-12-10 17:58:00,Developer C,VS Code,coding,5
+2026-12-10 18:03:00,Developer C,VS Code,coding,14
+2026-12-10 18:17:00,Developer C,Jira,task_review,14
+2026-12-10 18:31:00,Developer C,Browser,research,12
+2026-12-10 18:43:00,Developer C,VS Code,coding,10
+2026-12-10 18:53:00,Developer C,Slack,interruption,11
+2026-12-10 19:04:00,Developer C,VS Code,coding,15
+2026-12-10 19:19:00,Developer C,Terminal,development,5
+2026-12-10 19:24:00,Developer C,Slack,interruption,5
+2026-12-10 19:29:00,Developer C,Browser,research,4
+2026-12-10 19:33:00,Developer C,VS Code,coding,5
+2026-12-10 19:38:00,Developer C,Terminal,development,11
+2026-12-10 19:49:00,Developer C,Browser,research,3
+2026-12-10 19:52:00,Developer C,VS Code,coding,12
+2026-12-10 20:04:00,Developer C,Slack,interruption,13
+2026-12-10 20:17:00,Developer C,Slack,interruption,9
+2026-12-10 20:26:00,Developer C,VS Code,coding,4
+2026-12-10 20:30:00,Developer C,Slack,interruption,2
+2026-12-10 20:32:00,Developer C,Jira,task_review,15
+2026-12-10 20:47:00,Developer C,Browser,research,3
+2026-12-10 20:50:00,Developer C,Browser,research,5
+2026-12-10 20:55:00,Developer C,VS Code,coding,13
+2026-12-10 21:08:00,Developer C,VS Code,coding,2
+2026-12-10 21:10:00,Developer C,Slack,interruption,15
+2026-12-10 21:25:00,Developer C,VS Code,coding,4
+2026-12-10 21:29:00,Developer C,Browser,research,12
+2026-12-10 21:41:00,Developer C,VS Code,coding,10
+2026-12-10 21:51:00,Developer C,Slack,interruption,14
+2026-12-10 22:05:00,Developer C,Jira,task_review,11
+2026-12-10 22:16:00,Developer C,Browser,research,10
+2026-12-10 22:26:00,Developer C,VS Code,coding,10
+2026-12-10 22:36:00,Developer C,VS Code,coding,4
+2026-12-10 22:40:00,Developer C,Browser,research,9
+2026-12-10 22:49:00,Developer C,VS Code,coding,14
+2026-12-10 23:03:00,Developer C,VS Code,coding,12
+2026-12-10 23:15:00,Developer C,VS Code,coding,14
+2026-12-10 23:29:00,Developer C,VS Code,coding,12
+2026-12-10 23:41:00,Developer C,VS Code,coding,9
+2026-12-10 23:50:00,Developer C,VS Code,coding,6
+2026-12-10 23:56:00,Developer C,VS Code,coding,7
+2026-12-11 00:03:00,Developer C,VS Code,coding,10
+2026-12-11 00:13:00,Developer C,VS Code,coding,4
+2026-12-11 00:17:00,Developer C,VS Code,coding,13
+2026-12-11 00:30:00,Developer C,VS Code,coding,5
+2026-12-11 00:35:00,Developer C,VS Code,coding,8
+2026-12-11 00:43:00,Developer C,VS Code,coding,9
